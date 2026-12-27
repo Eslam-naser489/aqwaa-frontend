@@ -1,0 +1,11 @@
+وسوم الصفحة
+
+Page tags
+
+استخدم وسم العنوان الرئيسي ووسم الفقرة لتنظيم الصفحة.
+
+Use heading and paragraph tags to structure a page.
+
+Main heading  →  <h1>
+
+Paragraph  →  <p>

@@ -1,0 +1,11 @@
+السرعة
+
+Speed
+
+السرعة تساوي المسافة مقسومة على الزمن.
+
+Divide distance by elapsed time.
+
+60 km / 2 h  →  30 km/h
+
+90 km / 3 h  →  30 km/h

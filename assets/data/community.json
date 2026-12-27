@@ -1,0 +1,506 @@
+{
+  "students": [
+    {
+      "name": "ليلى حسن",
+      "week": 300,
+      "month": 825,
+      "referrals": 5,
+      "code": "AQ-1100"
+    },
+    {
+      "name": "أحمد عادل",
+      "week": 290,
+      "month": 920,
+      "referrals": 12,
+      "code": "AQ-1101"
+    },
+    {
+      "name": "يوسف سمير",
+      "week": 280,
+      "month": 1015,
+      "referrals": 1,
+      "code": "AQ-1102"
+    },
+    {
+      "name": "ندى علي",
+      "week": 270,
+      "month": 1110,
+      "referrals": 8,
+      "code": "AQ-1103"
+    },
+    {
+      "name": "سلمى ياسر",
+      "week": 260,
+      "month": 725,
+      "referrals": 15,
+      "code": "AQ-1104"
+    },
+    {
+      "name": "عمر إيهاب",
+      "week": 250,
+      "month": 820,
+      "referrals": 4,
+      "code": "AQ-1105"
+    },
+    {
+      "name": "حبيبة طارق",
+      "week": 240,
+      "month": 915,
+      "referrals": 11,
+      "code": "AQ-1106"
+    },
+    {
+      "name": "حسن إبراهيم",
+      "week": 230,
+      "month": 1010,
+      "referrals": 0,
+      "code": "AQ-1107"
+    },
+    {
+      "name": "سيف خالد",
+      "week": 220,
+      "month": 625,
+      "referrals": 7,
+      "code": "AQ-1108"
+    },
+    {
+      "name": "أميرة مصطفى",
+      "week": 210,
+      "month": 720,
+      "referrals": 14,
+      "code": "AQ-1109"
+    },
+    {
+      "name": "نور أيمن",
+      "week": 200,
+      "month": 815,
+      "referrals": 3,
+      "code": "AQ-1110"
+    },
+    {
+      "name": "مريم عمر",
+      "week": 190,
+      "month": 910,
+      "referrals": 10,
+      "code": "AQ-1111"
+    },
+    {
+      "name": "شادي أحمد",
+      "week": 180,
+      "month": 525,
+      "referrals": 17,
+      "code": "AQ-1112"
+    },
+    {
+      "name": "دينا سامح",
+      "week": 170,
+      "month": 620,
+      "referrals": 6,
+      "code": "AQ-1113"
+    },
+    {
+      "name": "إسراء حمدي",
+      "week": 160,
+      "month": 715,
+      "referrals": 13,
+      "code": "AQ-1114"
+    },
+    {
+      "name": "كريم محمد",
+      "week": 150,
+      "month": 810,
+      "referrals": 2,
+      "code": "AQ-1115"
+    },
+    {
+      "name": "ياسمين عمرو",
+      "week": 140,
+      "month": 425,
+      "referrals": 9,
+      "code": "AQ-1116"
+    },
+    {
+      "name": "ريم أشرف",
+      "week": 130,
+      "month": 520,
+      "referrals": 16,
+      "code": "AQ-1117"
+    },
+    {
+      "name": "فاطمة جمال",
+      "week": 120,
+      "month": 615,
+      "referrals": 5,
+      "code": "AQ-1118"
+    },
+    {
+      "name": "محمود طه",
+      "week": 110,
+      "month": 710,
+      "referrals": 12,
+      "code": "AQ-1119"
+    },
+    {
+      "name": "آية حسن",
+      "week": 100,
+      "month": 325,
+      "referrals": 1,
+      "code": "AQ-1120"
+    },
+    {
+      "name": "منة عادل",
+      "week": 90,
+      "month": 420,
+      "referrals": 8,
+      "code": "AQ-1121"
+    },
+    {
+      "name": "طارق محمد",
+      "week": 80,
+      "month": 515,
+      "referrals": 15,
+      "code": "AQ-1122"
+    },
+    {
+      "name": "علي سامي",
+      "week": 70,
+      "month": 610,
+      "referrals": 4,
+      "code": "AQ-1123"
+    },
+    {
+      "name": "شهد إمام",
+      "week": 60,
+      "month": 225,
+      "referrals": 11,
+      "code": "AQ-1124"
+    },
+    {
+      "name": "عبد الرحمن علي",
+      "week": 50,
+      "month": 320,
+      "referrals": 0,
+      "code": "AQ-1125"
+    },
+    {
+      "name": "يحيى عامر",
+      "week": 40,
+      "month": 415,
+      "referrals": 7,
+      "code": "AQ-1126"
+    },
+    {
+      "name": "هنا وائل",
+      "week": 30,
+      "month": 510,
+      "referrals": 14,
+      "code": "AQ-1127"
+    },
+    {
+      "name": "مصطفى طاهر",
+      "week": 20,
+      "month": 125,
+      "referrals": 3,
+      "code": "AQ-1128"
+    },
+    {
+      "name": "فرح شريف",
+      "week": 10,
+      "month": 220,
+      "referrals": 10,
+      "code": "AQ-1129"
+    }
+  ],
+  "rewards": [
+    {
+      "id": "book",
+      "value": 50,
+      "title": [
+        "كتاب إلكتروني في البرمجة",
+        "Programming e-book"
+      ]
+    },
+    {
+      "id": "discount",
+      "value": 100,
+      "title": [
+        "خصم ٢٠٪ على كورس",
+        "20% course discount"
+      ]
+    },
+    {
+      "id": "gift",
+      "value": 200,
+      "title": [
+        "حقيبة الأكاديمية",
+        "Academy backpack"
+      ]
+    }
+  ],
+  "cups": [
+    {
+      "id": "numbers",
+      "title": [
+        "تحدّي الأرقام",
+        "Number sprint"
+      ],
+      "courses": [
+        "math",
+        "algebra",
+        "physics"
+      ]
+    },
+    {
+      "id": "code",
+      "title": [
+        "كأس البرمجة",
+        "Coding cup"
+      ],
+      "courses": [
+        "scratch",
+        "web",
+        "flutter"
+      ]
+    },
+    {
+      "id": "language",
+      "title": [
+        "سباق اللغات",
+        "Language race"
+      ],
+      "courses": [
+        "english",
+        "french",
+        "english"
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "id": "p0",
+      "title": [
+        "مفكّرة المذاكرة",
+        "Study planner"
+      ],
+      "text": [
+        "تطبيق Flutter يقسّم المنهج إلى جلسات قصيرة ويتتبّع الإنجاز الأسبوعي.",
+        "A Flutter app that splits the syllabus into short sessions and tracks weekly progress."
+      ],
+      "author": "ليلى حسن",
+      "track": "coding",
+      "samples": [
+        [
+          "السبت • جبر • ٢٥ دقيقة",
+          "Saturday • Algebra • 25 min"
+        ],
+        [
+          "الأحد • فرنسي • ١٥ دقيقة",
+          "Sunday • French • 15 min"
+        ],
+        [
+          "الإثنين • برمجة • ٣٠ دقيقة",
+          "Monday • Coding • 30 min"
+        ]
+      ]
+    },
+    {
+      "id": "p1",
+      "title": [
+        "معمل الحركة",
+        "Motion lab"
+      ],
+      "text": [
+        "محاكاة لحساب سرعة قطار من المسافة والزمن ومقارنة الرحلات.",
+        "A simulation comparing train speeds using distance and elapsed time."
+      ],
+      "author": "أحمد عادل",
+      "track": "school",
+      "samples": [
+        [
+          "٦٠ كم في ساعة • ٦٠ كم/س",
+          "60 km in 1 hour • 60 km/h"
+        ],
+        [
+          "٩٠ كم في ٣ ساعات • ٣٠ كم/س",
+          "90 km in 3 hours • 30 km/h"
+        ],
+        [
+          "١٢٠ كم في ساعتين • ٦٠ كم/س",
+          "120 km in 2 hours • 60 km/h"
+        ]
+      ]
+    },
+    {
+      "id": "p2",
+      "title": [
+        "قاموس المسافر",
+        "Travel dictionary"
+      ],
+      "text": [
+        "بطاقات فرنسية وإنجليزية لمواقف المطار والمطعم مع تدريبات للمراجعة.",
+        "French and English flashcards for airports and restaurants with revision drills."
+      ],
+      "author": "يوسف سمير",
+      "track": "languages",
+      "samples": [
+        [
+          "المطار • Aéroport",
+          "Airport • Aéroport"
+        ],
+        [
+          "التذكرة • Billet",
+          "Ticket • Billet"
+        ],
+        [
+          "المطعم • Restaurant",
+          "Restaurant • Restaurant"
+        ]
+      ]
+    },
+    {
+      "id": "p3",
+      "title": [
+        "أول مقابلة",
+        "First interview"
+      ],
+      "text": [
+        "دليل تفاعلي للتدرّب على أسئلة المقابلات وبناء إجابة من خبرة شخصية.",
+        "An interactive guide to building interview answers from personal experience."
+      ],
+      "author": "ندى علي",
+      "track": "career",
+      "samples": [
+        [
+          "الموقف • تأخر تسليم المشروع",
+          "Situation • A project fell behind schedule"
+        ],
+        [
+          "الإجراء • قسّمت المهام بين الزملاء",
+          "Action • I split the work across the team"
+        ],
+        [
+          "النتيجة • سلّمنا النسخة في موعدها",
+          "Result • We released on time"
+        ]
+      ]
+    },
+    {
+      "id": "p4",
+      "title": [
+        "رفّ الكتب",
+        "Bookshelf"
+      ],
+      "text": [
+        "موقع ويب لفرز الكتب حسب النوع والبحث باسم الكاتب وإدارة الإعارات.",
+        "A searchable library website for filtering books and tracking loans."
+      ],
+      "author": "سلمى ياسر",
+      "track": "coding",
+      "samples": [
+        [
+          "الأيام • طه حسين • متاح",
+          "The Days • Taha Hussein • Available"
+        ],
+        [
+          "عودة الروح • توفيق الحكيم • مُعار",
+          "Return of the Spirit • Tawfiq al-Hakim • On loan"
+        ],
+        [
+          "بين القصرين • نجيب محفوظ • متاح",
+          "Palace Walk • Naguib Mahfouz • Available"
+        ]
+      ]
+    },
+    {
+      "id": "p5",
+      "title": [
+        "مدينة الكسور",
+        "Fraction city"
+      ],
+      "text": [
+        "لعبة ألغاز تربط الكسور بتقسيم الأشكال الهندسية لطلاب الابتدائي.",
+        "A puzzle game teaching primary students about fractions using geometric shapes."
+      ],
+      "author": "عمر إيهاب",
+      "track": "school",
+      "samples": [
+        [
+          "ربع • جزء واحد من أربعة",
+          "A quarter • One part out of four"
+        ],
+        [
+          "نصف • جزآن من أربعة",
+          "A half • Two parts out of four"
+        ],
+        [
+          "ثلاثة أرباع • ثلاثة أجزاء من أربعة",
+          "Three quarters • Three parts out of four"
+        ]
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "id": "v1",
+      "value": 2,
+      "title": [
+        "مراجعة الجبر",
+        "Algebra review"
+      ]
+    },
+    {
+      "id": "v2",
+      "value": 1,
+      "title": [
+        "محادثة إنجليزية",
+        "English conversation"
+      ]
+    },
+    {
+      "id": "v3",
+      "value": 2,
+      "title": [
+        "ورشة سكراتش",
+        "Scratch workshop"
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "shop",
+      "value": 1200,
+      "title": [
+        "مكتبة المنوفية",
+        "Menoufia Books"
+      ],
+      "text": [
+        "صمّم فهرس منتجات متجاوبًا مع بحث وتصنيف للكتب.",
+        "Build a responsive book catalogue with search and categories."
+      ]
+    },
+    {
+      "id": "language",
+      "value": 750,
+      "title": [
+        "مركز آفاق",
+        "Afaq Centre"
+      ],
+      "text": [
+        "ترجم عشر بطاقات تعليمية وراجع المصطلحات الإنجليزية.",
+        "Translate ten study cards and review the English terminology."
+      ]
+    },
+    {
+      "id": "portfolio",
+      "value": 950,
+      "title": [
+        "استوديو نون",
+        "Noon Studio"
+      ],
+      "text": [
+        "طوّر معرض أعمال للهواتف مع تفاصيل لكل مشروع.",
+        "Build a mobile portfolio with a detail view for each project."
+      ]
+    }
+  ]
+}

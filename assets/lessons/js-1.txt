@@ -1,0 +1,11 @@
+المقارنات
+
+Comparisons
+
+تنتج المقارنة قيمة منطقية صحيحة أو خاطئة.
+
+A comparison returns a boolean.
+
+5 > 4  →  true
+
+2 > 8  →  false

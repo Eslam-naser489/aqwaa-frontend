@@ -1,0 +1,11 @@
+حركة الكائن
+
+Moving a sprite
+
+اجمع الخطوات في الاتجاه نفسه.
+
+Add the steps in the same direction.
+
+move 5 + move 2  →  7
+
+move 4 + move 3  →  7

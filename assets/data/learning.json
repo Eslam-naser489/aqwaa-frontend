@@ -1,0 +1,952 @@
+{
+  "courses": [
+    {
+      "id": "math",
+      "track": "school",
+      "stages": [
+        "primary"
+      ],
+      "title": [
+        "أسرار الحساب",
+        "Everyday maths"
+      ],
+      "teacher": "محمد علي",
+      "rating": 4.9,
+      "price": 99,
+      "lessons": [
+        {
+          "id": "math-0",
+          "title": [
+            "الجمع",
+            "Addition"
+          ],
+          "summary": [
+            "نجمع الكميات لمعرفة المجموع.",
+            "Add quantities to find the total."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "3 + 5",
+              "options": [
+                "8",
+                "7"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "4 + 6",
+              "options": [
+                "12",
+                "10"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "math-1",
+          "title": [
+            "الضرب",
+            "Multiplication"
+          ],
+          "summary": [
+            "الضرب اختصار لجمع مجموعات متساوية.",
+            "Multiply to add equal groups."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "3 × 4",
+              "options": [
+                "12",
+                "7"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "5 × 2",
+              "options": [
+                "25",
+                "10"
+              ],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "algebra",
+      "track": "school",
+      "stages": [
+        "middle"
+      ],
+      "title": [
+        "الجبر خطوة بخطوة",
+        "Practical algebra"
+      ],
+      "teacher": "سارة أحمد",
+      "rating": 4.800000000000001,
+      "price": 99,
+      "lessons": [
+        {
+          "id": "algebra-0",
+          "title": [
+            "عزل المتغير",
+            "Isolating x"
+          ],
+          "summary": [
+            "اطرح العدد نفسه من الطرفين لعزل المتغير.",
+            "Subtract the same number from both sides."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "x + 3 = 8",
+              "options": [
+                "5",
+                "11"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "x + 2 = 6",
+              "options": [
+                "8",
+                "4"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "algebra-1",
+          "title": [
+            "القسمة",
+            "Division"
+          ],
+          "summary": [
+            "اقسم الطرفين على معامل المتغير.",
+            "Divide both sides by the coefficient."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "3x = 12",
+              "options": [
+                "4",
+                "9"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "5x = 10",
+              "options": [
+                "5",
+                "2"
+              ],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "track": "school",
+      "stages": [
+        "secondary"
+      ],
+      "title": [
+        "الفيزياء والحركة",
+        "Motion physics"
+      ],
+      "teacher": "أحمد جمال",
+      "rating": 4.7,
+      "price": 99,
+      "lessons": [
+        {
+          "id": "physics-0",
+          "title": [
+            "السرعة",
+            "Speed"
+          ],
+          "summary": [
+            "السرعة تساوي المسافة مقسومة على الزمن.",
+            "Divide distance by elapsed time."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "60 km / 2 h",
+              "options": [
+                "30 km/h",
+                "120 km/h"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "90 km / 3 h",
+              "options": [
+                "270 km/h",
+                "30 km/h"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "physics-1",
+          "title": [
+            "المسافة",
+            "Distance"
+          ],
+          "summary": [
+            "اضرب السرعة الثابتة في الزمن لحساب المسافة.",
+            "Multiply constant speed by time."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "20 km/h × 2 h",
+              "options": [
+                "40 km",
+                "10 km"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "10 km/h × 5 h",
+              "options": [
+                "2 km",
+                "50 km"
+              ],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scratch",
+      "track": "coding",
+      "stages": [
+        "primary",
+        "middle"
+      ],
+      "title": [
+        "مغامرات سكراتش",
+        "Scratch adventures"
+      ],
+      "teacher": "ندى محمود",
+      "rating": 4.6000000000000005,
+      "price": 199,
+      "lessons": [
+        {
+          "id": "scratch-0",
+          "title": [
+            "حركة الكائن",
+            "Moving a sprite"
+          ],
+          "summary": [
+            "اجمع الخطوات في الاتجاه نفسه.",
+            "Add the steps in the same direction."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "move 5 + move 2",
+              "options": [
+                "7",
+                "3"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "move 4 + move 3",
+              "options": [
+                "12",
+                "7"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "scratch-1",
+          "title": [
+            "التكرار",
+            "Loops"
+          ],
+          "summary": [
+            "اضرب عدد الخطوات في عدد مرات التكرار.",
+            "Multiply steps by the repetition count."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "repeat 3 (move 2)",
+              "options": [
+                "6",
+                "5"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "repeat 4 (move 3)",
+              "options": [
+                "7",
+                "12"
+              ],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "web",
+      "track": "coding",
+      "stages": [
+        "middle",
+        "secondary",
+        "university"
+      ],
+      "title": [
+        "تصميم الويب HTML وCSS",
+        "HTML and CSS"
+      ],
+      "teacher": "عمر حسن",
+      "rating": 4.9,
+      "price": 199,
+      "lessons": [
+        {
+          "id": "web-0",
+          "title": [
+            "وسوم الصفحة",
+            "Page tags"
+          ],
+          "summary": [
+            "استخدم وسم العنوان الرئيسي ووسم الفقرة لتنظيم الصفحة.",
+            "Use heading and paragraph tags to structure a page."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "Main heading",
+              "options": [
+                "<h1>",
+                "<p>"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "Paragraph",
+              "options": [
+                "<h1>",
+                "<p>"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "web-1",
+          "title": [
+            "ألوان الصفحة",
+            "Page colours"
+          ],
+          "summary": [
+            "تتحكم خصائص التنسيق في لون النص والخلفية.",
+            "Style text and background colours separately."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "Text colour",
+              "options": [
+                "color",
+                "background"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "Background colour",
+              "options": [
+                "color",
+                "background-color"
+              ],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "coding",
+      "stages": [
+        "secondary",
+        "university",
+        "graduate"
+      ],
+      "title": [
+        "أساسيات Flutter",
+        "Flutter essentials"
+      ],
+      "teacher": "مريم عادل",
+      "rating": 4.800000000000001,
+      "price": 199,
+      "lessons": [
+        {
+          "id": "flutter-0",
+          "title": [
+            "عناصر الواجهة",
+            "Widgets"
+          ],
+          "summary": [
+            "اعرض النص بعنصر النص والصورة بعنصر الصورة.",
+            "Choose a widget for text or images."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "Display a sentence",
+              "options": [
+                "Text",
+                "Image"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "Display a photo",
+              "options": [
+                "Text",
+                "Image"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "flutter-1",
+          "title": [
+            "تنظيم العناصر",
+            "Layouts"
+          ],
+          "summary": [
+            "رتّب العناصر أفقيًا في صف ورأسيًا في عمود.",
+            "Arrange children horizontally in rows and vertically in columns."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "Horizontal layout",
+              "options": [
+                "Row",
+                "Column"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "Vertical layout",
+              "options": [
+                "Row",
+                "Column"
+              ],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "js",
+      "track": "coding",
+      "stages": [
+        "secondary",
+        "university",
+        "graduate"
+      ],
+      "title": [
+        "مدخل إلى JavaScript",
+        "JavaScript basics"
+      ],
+      "teacher": "خالد سعيد",
+      "rating": 4.7,
+      "price": 199,
+      "lessons": [
+        {
+          "id": "js-0",
+          "title": [
+            "العمليات",
+            "Operators"
+          ],
+          "summary": [
+            "يحسب رمز النسبة المئوية باقي القسمة.",
+            "The percent operator returns the remainder."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "7 % 3",
+              "options": [
+                "1",
+                "2"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "8 % 3",
+              "options": [
+                "3",
+                "2"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "js-1",
+          "title": [
+            "المقارنات",
+            "Comparisons"
+          ],
+          "summary": [
+            "تنتج المقارنة قيمة منطقية صحيحة أو خاطئة.",
+            "A comparison returns a boolean."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "5 > 4",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "2 > 8",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "track": "languages",
+      "stages": [
+        "primary",
+        "middle",
+        "secondary",
+        "university",
+        "graduate"
+      ],
+      "title": [
+        "الإنجليزية اليومية",
+        "Everyday English"
+      ],
+      "teacher": "هبة سمير",
+      "rating": 4.6000000000000005,
+      "price": 199,
+      "lessons": [
+        {
+          "id": "english-0",
+          "title": [
+            "فعل الكينونة",
+            "To be"
+          ],
+          "summary": [
+            "يتغير الفعل بحسب الضمير.",
+            "Match the verb to the subject."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "I __ happy",
+              "options": [
+                "am",
+                "is"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "She __ here",
+              "options": [
+                "are",
+                "is"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "english-1",
+          "title": [
+            "الجمع",
+            "Plurals"
+          ],
+          "summary": [
+            "بعض الأسماء لها جمع غير منتظم.",
+            "Some nouns have irregular plurals."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "Two __ (child)",
+              "options": [
+                "children",
+                "childs"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "Three __ (men / mans)",
+              "options": [
+                "mans",
+                "men"
+              ],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "french",
+      "track": "languages",
+      "stages": [
+        "middle",
+        "secondary",
+        "university",
+        "graduate"
+      ],
+      "title": [
+        "الفرنسية للمبتدئين",
+        "First steps in French"
+      ],
+      "teacher": "محمد علي",
+      "rating": 4.9,
+      "price": 199,
+      "lessons": [
+        {
+          "id": "french-0",
+          "title": [
+            "التحية",
+            "Greetings"
+          ],
+          "summary": [
+            "اختر التحية المناسبة للوقت.",
+            "Choose the greeting for the time of day."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "Good morning",
+              "options": [
+                "Bonjour",
+                "Bonsoir"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "Good evening",
+              "options": [
+                "Bonjour",
+                "Bonsoir"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "french-1",
+          "title": [
+            "الأعداد",
+            "Numbers"
+          ],
+          "summary": [
+            "اربط كل عدد باسمه الفرنسي.",
+            "Match each numeral with its French name."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "2",
+              "options": [
+                "deux",
+                "trois"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "3",
+              "options": [
+                "quatre",
+                "trois"
+              ],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cv",
+      "track": "career",
+      "stages": [
+        "secondary",
+        "university",
+        "graduate"
+      ],
+      "title": [
+        "كتابة السيرة الذاتية",
+        "Writing a CV"
+      ],
+      "teacher": "سارة أحمد",
+      "rating": 4.800000000000001,
+      "price": 299,
+      "lessons": [
+        {
+          "id": "cv-0",
+          "title": [
+            "الإنجازات",
+            "Achievements"
+          ],
+          "summary": [
+            "استخدم أرقامًا محددة لتوضيح أثر عملك.",
+            "Quantify the impact of your work."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "Measurable impact",
+              "options": [
+                "Sales up 20%",
+                "Worked hard"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "Specific result",
+              "options": [
+                "Good developer",
+                "Built 5 apps"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "cv-1",
+          "title": [
+            "التنسيق",
+            "Formatting"
+          ],
+          "summary": [
+            "اختر عنوانًا واضحًا لكل قسم.",
+            "Use descriptive section headings."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "University degree",
+              "options": [
+                "Education",
+                "Experience"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "Previous job",
+              "options": [
+                "Education",
+                "Experience"
+              ],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linkedin",
+      "track": "career",
+      "stages": [
+        "university",
+        "graduate"
+      ],
+      "title": [
+        "ملفك على LinkedIn",
+        "LinkedIn profile"
+      ],
+      "teacher": "أحمد جمال",
+      "rating": 4.7,
+      "price": 299,
+      "lessons": [
+        {
+          "id": "linkedin-0",
+          "title": [
+            "العنوان المهني",
+            "Headline"
+          ],
+          "summary": [
+            "اذكر تخصصك بوضوح في العنوان.",
+            "State your specialty in the headline."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "Specific role",
+              "options": [
+                "Flutter developer",
+                "Job seeker"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "Specific skill",
+              "options": [
+                "Hard worker",
+                "Data analysis"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "linkedin-1",
+          "title": [
+            "نماذج العمل",
+            "Portfolio"
+          ],
+          "summary": [
+            "اعرض أدلة ملموسة على مهاراتك.",
+            "Show tangible evidence of skills."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "Design sample",
+              "options": [
+                "Prototype",
+                "Job title"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "Coding sample",
+              "options": [
+                "Profile photo",
+                "GitHub project"
+              ],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interview",
+      "track": "career",
+      "stages": [
+        "university",
+        "graduate"
+      ],
+      "title": [
+        "مهارات المقابلة",
+        "Interview skills"
+      ],
+      "teacher": "ندى محمود",
+      "rating": 4.6000000000000005,
+      "price": 299,
+      "lessons": [
+        {
+          "id": "interview-0",
+          "title": [
+            "الموقف والمهمة",
+            "Situation and task"
+          ],
+          "summary": [
+            "ابدأ بالسياق ثم وضّح مسؤوليتك.",
+            "Describe the context and your responsibility."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "STAR — S",
+              "options": [
+                "Situation",
+                "Skills"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "STAR — T",
+              "options": [
+                "Timing",
+                "Task"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "interview-1",
+          "title": [
+            "الفعل والنتيجة",
+            "Action and result"
+          ],
+          "summary": [
+            "اشرح ما فعلته والنتيجة التي حققتها.",
+            "Describe what you did and the outcome."
+          ],
+          "seconds": 24,
+          "questions": [
+            {
+              "prompt": "STAR — A",
+              "options": [
+                "Action",
+                "Answer"
+              ],
+              "correct": 0
+            },
+            {
+              "prompt": "STAR — R",
+              "options": [
+                "Role",
+                "Result"
+              ],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "leaders": [
+    {
+      "name": "ليلى حسن",
+      "points": 3450
+    },
+    {
+      "name": "أحمد عادل",
+      "points": 3200
+    },
+    {
+      "name": "يوسف سمير",
+      "points": 2950
+    }
+  ],
+  "session": {
+    "course": "algebra",
+    "hour": 18
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "role": "student",
+    "name": "أحمد محمود",
+    "email": "student@aqwaa.test",
+    "phone": "01000000000"
+  },
+  {
+    "role": "parent",
+    "name": "منى حسن",
+    "email": "parent@aqwaa.test",
+    "phone": "01000000001"
+  },
+  {
+    "role": "teacher",
+    "name": "محمد علي",
+    "email": "teacher@aqwaa.test",
+    "phone": "01000000002"
+  },
+  {
+    "role": "admin",
+    "name": "سارة عادل",
+    "email": "admin@aqwaa.test",
+    "phone": "01000000003"
+  }
+]

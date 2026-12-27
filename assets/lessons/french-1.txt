@@ -1,0 +1,11 @@
+الأعداد
+
+Numbers
+
+اربط كل عدد باسمه الفرنسي.
+
+Match each numeral with its French name.
+
+2  →  deux
+
+3  →  trois

@@ -1,0 +1,202 @@
+{
+  "notifications": [
+    {"id":"schedule","target":"live","title":["راجع مواعيد الجلسات القادمة","Check your upcoming live sessions"]},
+    {"id":"progress","target":"progress","title":["تابع تقدّمك وراجع الدروس المقترحة","Review your progress and suggested lessons"]},
+    {"id":"rewards","target":"rewards","title":["اكتشف المكافآت المتاحة برصيدك","Explore rewards you can redeem"]}
+  ],
+  "teachers": [
+    {
+      "id": "t1",
+      "courses": [
+        "math",
+        "french"
+      ],
+      "years": 9,
+      "students": 320
+    },
+    {
+      "id": "t2",
+      "courses": [
+        "algebra",
+        "cv"
+      ],
+      "years": 7,
+      "students": 285
+    },
+    {
+      "id": "t3",
+      "courses": [
+        "physics",
+        "linkedin"
+      ],
+      "years": 12,
+      "students": 410
+    },
+    {
+      "id": "t4",
+      "courses": [
+        "scratch",
+        "interview"
+      ],
+      "years": 5,
+      "students": 190
+    },
+    {
+      "id": "t5",
+      "courses": [
+        "web"
+      ],
+      "years": 8,
+      "students": 350
+    },
+    {
+      "id": "t6",
+      "courses": [
+        "flutter"
+      ],
+      "years": 6,
+      "students": 276
+    },
+    {
+      "id": "t7",
+      "courses": [
+        "js"
+      ],
+      "years": 4,
+      "students": 213
+    },
+    {
+      "id": "t8",
+      "courses": [
+        "english"
+      ],
+      "years": 10,
+      "students": 387
+    }
+  ],
+  "sessions": [
+    {
+      "id": "next0",
+      "course": "algebra",
+      "hours": 0,
+      "url": "https://zoom.us/test",
+      "attended": false
+    },
+    {
+      "id": "next1",
+      "course": "flutter",
+      "hours": 2,
+      "url": "https://zoom.us/test",
+      "attended": false
+    },
+    {
+      "id": "next2",
+      "course": "english",
+      "hours": 4,
+      "url": "https://zoom.us/test",
+      "attended": false
+    },
+    {
+      "id": "past0",
+      "course": "math",
+      "hours": -48,
+      "recording": "math-0",
+      "attended": true
+    },
+    {
+      "id": "past1",
+      "course": "algebra",
+      "hours": -72,
+      "recording": "algebra-0",
+      "attended": false
+    },
+    {
+      "id": "past2",
+      "course": "physics",
+      "hours": -96,
+      "recording": "physics-0",
+      "attended": true
+    },
+    {
+      "id": "past3",
+      "course": "scratch",
+      "hours": -120,
+      "recording": "scratch-0",
+      "attended": false
+    },
+    {
+      "id": "past4",
+      "course": "web",
+      "hours": -144,
+      "recording": "web-0",
+      "attended": true
+    },
+    {
+      "id": "past5",
+      "course": "flutter",
+      "hours": -168,
+      "recording": "flutter-0",
+      "attended": true
+    },
+    {
+      "id": "past6",
+      "course": "js",
+      "hours": -192,
+      "recording": "js-0",
+      "attended": true
+    },
+    {
+      "id": "past7",
+      "course": "english",
+      "hours": -216,
+      "recording": "english-0",
+      "attended": false
+    }
+  ],
+  "plans": [
+    {
+      "id": "basic",
+      "price": 99,
+      "tracks": [
+        "school"
+      ]
+    },
+    {
+      "id": "premium",
+      "price": 199,
+      "tracks": [
+        "school",
+        "coding",
+        "languages"
+      ]
+    },
+    {
+      "id": "career",
+      "price": 299,
+      "tracks": [
+        "school",
+        "coding",
+        "languages",
+        "career"
+      ]
+    }
+  ],
+  "messages": {
+    "greeting": [
+      "أهلًا بك! ما سؤالك عن الدرس؟",
+      "Welcome! What would you like to ask?"
+    ],
+    "announcement": [
+      "ملف المراجعة متاح في صفحة الدرس.",
+      "Review notes are available on the lesson page."
+    ],
+    "reply": [
+      "وصلت رسالتك، شكرًا لمشاركتك.",
+      "Message received, thanks for sharing."
+    ],
+    "groupReply": [
+      "خلّينا نراجع المثال معًا في الجلسة القادمة.",
+      "Let’s review the example together in the next session."
+    ]
+  }
+}

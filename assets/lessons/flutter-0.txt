@@ -1,0 +1,11 @@
+عناصر الواجهة
+
+Widgets
+
+اعرض النص بعنصر النص والصورة بعنصر الصورة.
+
+Choose a widget for text or images.
+
+Display a sentence  →  Text
+
+Display a photo  →  Image

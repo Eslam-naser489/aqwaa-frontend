@@ -1,0 +1,11 @@
+القسمة
+
+Division
+
+اقسم الطرفين على معامل المتغير.
+
+Divide both sides by the coefficient.
+
+3x = 12  →  4
+
+5x = 10  →  2

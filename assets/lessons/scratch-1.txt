@@ -1,0 +1,11 @@
+التكرار
+
+Loops
+
+اضرب عدد الخطوات في عدد مرات التكرار.
+
+Multiply steps by the repetition count.
+
+repeat 3 (move 2)  →  6
+
+repeat 4 (move 3)  →  12

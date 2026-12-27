@@ -1,0 +1,43 @@
+name: aqwaa
+description: AQWAA Academy
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.13.5
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  intl: ^0.20.2
+  flutter_riverpod: ^3.0.0
+  go_router: ^18.1.1
+  dio: ^5.9.0
+  shared_preferences: ^2.5.5
+  chewie: ^1.12.1
+  video_player: ^2.11.1
+  fl_chart: ^1.1.1
+  path_provider: ^2.1.7
+  web: ^1.1.2
+  file_picker: ^13.3.2
+  url_launcher: ^6.3.2
+  share_plus: ^13.3.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/identity/
+    - assets/data/
+    - assets/lessons/
+    - assets/fonts/OFL.txt
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo.ttf
+
+

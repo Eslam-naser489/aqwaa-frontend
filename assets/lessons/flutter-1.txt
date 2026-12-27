@@ -1,0 +1,11 @@
+تنظيم العناصر
+
+Layouts
+
+رتّب العناصر أفقيًا في صف ورأسيًا في عمود.
+
+Arrange children horizontally in rows and vertically in columns.
+
+Horizontal layout  →  Row
+
+Vertical layout  →  Column

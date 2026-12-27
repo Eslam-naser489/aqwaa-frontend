@@ -1,0 +1,11 @@
+الجمع
+
+Addition
+
+نجمع الكميات لمعرفة المجموع.
+
+Add quantities to find the total.
+
+3 + 5  →  8
+
+4 + 6  →  10

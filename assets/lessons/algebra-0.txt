@@ -1,0 +1,11 @@
+عزل المتغير
+
+Isolating x
+
+اطرح العدد نفسه من الطرفين لعزل المتغير.
+
+Subtract the same number from both sides.
+
+x + 3 = 8  →  5
+
+x + 2 = 6  →  4

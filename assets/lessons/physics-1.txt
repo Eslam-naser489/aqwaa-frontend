@@ -1,0 +1,11 @@
+المسافة
+
+Distance
+
+اضرب السرعة الثابتة في الزمن لحساب المسافة.
+
+Multiply constant speed by time.
+
+20 km/h × 2 h  →  40 km
+
+10 km/h × 5 h  →  50 km

@@ -1,0 +1,240 @@
+{
+  "totals": {
+    "students": 1250,
+    "teachers": 45,
+    "courses": 120
+  },
+  "revenue": [
+    78000,
+    92000,
+    87500,
+    104000,
+    115000,
+    125500
+  ],
+  "pupils": [
+    {
+      "id": "S1001",
+      "name": "أحمد محمود",
+      "email": "student@aqwaa.test",
+      "progress": 50,
+      "absences": [
+        2
+      ],
+      "days": 1,
+      "quiz": 90,
+      "plan": "premium"
+    },
+    {
+      "id": "S1002",
+      "name": "مريم ياسر",
+      "email": "s1002@aqwaa.test",
+      "progress": 86,
+      "absences": [
+        1
+      ],
+      "days": 2,
+      "quiz": 88,
+      "plan": "basic"
+    },
+    {
+      "id": "S1003",
+      "name": "زياد سمير",
+      "email": "s1003@aqwaa.test",
+      "progress": 34,
+      "absences": [
+        0,
+        1,
+        3
+      ],
+      "days": 18,
+      "quiz": 86,
+      "plan": "career"
+    },
+    {
+      "id": "S1004",
+      "name": "رنا إيهاب",
+      "email": "s1004@aqwaa.test",
+      "progress": 91,
+      "absences": [
+        4
+      ],
+      "days": 1,
+      "quiz": 84,
+      "plan": null
+    },
+    {
+      "id": "S1005",
+      "name": "حسن عمر",
+      "email": "s1005@aqwaa.test",
+      "progress": 74,
+      "absences": [],
+      "days": 3,
+      "quiz": 82,
+      "plan": "premium"
+    },
+    {
+      "id": "S1006",
+      "name": "نور هشام",
+      "email": "s1006@aqwaa.test",
+      "progress": 48,
+      "absences": [
+        0,
+        2
+      ],
+      "days": 15,
+      "quiz": 80,
+      "plan": "basic"
+    },
+    {
+      "id": "S1007",
+      "name": "ليلى طارق",
+      "email": "s1007@aqwaa.test",
+      "progress": 62,
+      "absences": [
+        1
+      ],
+      "days": 4,
+      "quiz": 78,
+      "plan": "career"
+    },
+    {
+      "id": "S1008",
+      "name": "كريم جمال",
+      "email": "s1008@aqwaa.test",
+      "progress": 55,
+      "absences": [
+        3
+      ],
+      "days": 3,
+      "quiz": 76,
+      "plan": null
+    },
+    {
+      "id": "S1009",
+      "name": "سيف أشرف",
+      "email": "s1009@aqwaa.test",
+      "progress": 40,
+      "absences": [
+        1,
+        2,
+        3
+      ],
+      "days": 12,
+      "quiz": 74,
+      "plan": "premium"
+    },
+    {
+      "id": "S1010",
+      "name": "منى عادل",
+      "email": "s1010@aqwaa.test",
+      "progress": 77,
+      "absences": [],
+      "days": 0,
+      "quiz": 72,
+      "plan": "basic"
+    },
+    {
+      "id": "S1011",
+      "name": "هنا علي",
+      "email": "s1011@aqwaa.test",
+      "progress": 93,
+      "absences": [
+        2
+      ],
+      "days": 2,
+      "quiz": 70,
+      "plan": "career"
+    },
+    {
+      "id": "S1012",
+      "name": "ياسر خالد",
+      "email": "s1012@aqwaa.test",
+      "progress": 30,
+      "absences": [
+        0,
+        1,
+        4
+      ],
+      "days": 22,
+      "quiz": 68,
+      "plan": null
+    }
+  ],
+  "work": [
+    {
+      "student": "S1001",
+      "lesson": "math-0",
+      "file": "sums.pdf",
+      "title": [
+        "تدريب على الجمع",
+        "Addition practice"
+      ]
+    },
+    {
+      "student": "S1002",
+      "lesson": "math-1",
+      "file": "multiply.pdf",
+      "title": [
+        "تدريب على الضرب",
+        "Multiplication practice"
+      ]
+    },
+    {
+      "student": "S1001",
+      "lesson": "french-0",
+      "file": "bonjour.pdf",
+      "title": [
+        "التحيات الفرنسية",
+        "French greetings"
+      ],
+      "grade": 90,
+      "note": [
+        "ممتاز، راجع النطق.",
+        "Well done. Review pronunciation."
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "student": "S1001",
+      "body": [
+        "هل نراجع المسألة الثانية في الحصة القادمة؟",
+        "Can we review the second problem next time?"
+      ]
+    },
+    {
+      "student": "S1002",
+      "body": [
+        "أرسلت حل الواجب، شكرًا لك.",
+        "I sent my homework. Thank you."
+      ]
+    }
+  ],
+  "ratings": [
+    {
+      "score": 5,
+      "body": [
+        "شرح واضح وأمثلة مفيدة",
+        "Clear explanations with useful examples"
+      ]
+    },
+    {
+      "score": 4,
+      "body": [
+        "أحتاج وقتًا أطول للأسئلة",
+        "More time for questions, please"
+      ]
+    }
+  ],
+  "payouts": [
+    {
+      "course": "math",
+      "amount": 3200
+    },
+    {
+      "course": "french",
+      "amount": 2150
+    }
+  ]
+}

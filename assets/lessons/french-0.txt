@@ -1,0 +1,11 @@
+التحية
+
+Greetings
+
+اختر التحية المناسبة للوقت.
+
+Choose the greeting for the time of day.
+
+Good morning  →  Bonjour
+
+Good evening  →  Bonsoir

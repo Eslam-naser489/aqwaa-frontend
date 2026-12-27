@@ -1,0 +1,11 @@
+ألوان الصفحة
+
+Page colours
+
+تتحكم خصائص التنسيق في لون النص والخلفية.
+
+Style text and background colours separately.
+
+Text colour  →  color
+
+Background colour  →  background-color
